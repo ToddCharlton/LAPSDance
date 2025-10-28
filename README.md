@@ -1,0 +1,1 @@
+# This script is a re-work of LAPS UI for better password readability
